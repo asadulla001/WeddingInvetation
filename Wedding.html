@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#092c23">
+<title>Ubaidulla Qadri & Nargis | Wedding Invitation</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:#092c23;color:#f8edcf;
+  font-family:'Poppins',sans-serif;
+  overflow-x:hidden;
+}
+#stars{
+  position:fixed;inset:0;width:100%;height:100%;
+  pointer-events:none;z-index:5;
+}
+section{
+  position:relative;padding:75px 20px;
+  text-align:center;overflow:hidden;
+}
+.hero{
+  min-height:100vh;display:flex;align-items:center;
+  justify-content:center;flex-direction:column;
+  background:linear-gradient(#061b17bb,#061b17dd),
+  url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1800&q=85') center/cover;
+}
+.arabic{font-size:35px;color:#e5c477;margin-bottom:22px}
+.script{font-family:'Great Vibes',cursive;color:#e9cc83}
+.hero h1{font-size:clamp(40px,8vw,75px);font-weight:400}
+.hero h2{font-family:'Cinzel',serif;font-size:15px;letter-spacing:5px;margin:20px 0}
+.hero p{max-width:650px;line-height:2;padding:10px}
+.gold{color:#e9cc83}
+.date{font-family:'Cinzel',serif;letter-spacing:5px;margin-top:25px}
+.heading{
+  font-family:'Cinzel',serif;color:#e9cc83;
+  font-size:clamp(23px,5vw,35px);margin-bottom:20px;
+}
+.subheading{letter-spacing:4px;font-size:12px;margin-bottom:25px}
+.content{max-width:850px;margin:auto;line-height:2}
+.invitation{background:#0d382d}
+.events{background:#08271f}
+.event-grid{
+  max-width:950px;margin:35px auto;
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:20px;
+}
+.event{
+  padding:30px 18px;border:1px solid #b99b57;
+  background:#103b30;border-radius:5px;
+}
+.event h3{font-family:'Cinzel',serif;color:#e9cc83;font-size:23px}
+.event .event-date{font-size:20px;margin:15px 0}
+.event p{font-size:14px;line-height:2}
+.family{background:#0d382d}
+.family-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:15px;max-width:750px;margin:30px auto;
+}
+.family-card{padding:18px;border-bottom:1px solid #c9a85f}
+.countdown{background:#08271f}
+.timer{
+  display:flex;justify-content:center;gap:12px;
+  flex-wrap:wrap;margin:30px auto;
+}
+.time-box{
+  border:1px solid #c9a85f;padding:17px;
+  min-width:85px;background:#103b30;
+}
+.time-box strong{display:block;font-size:30px;color:#e9cc83}
+.time-box span{font-size:11px;letter-spacing:2px}
+.closing{
+  background:linear-gradient(#092c23dd,#092c23ee),
+  url('https://images.unsplash.com/photo-1519225421980-888cb07ee8c7?auto=format&fit=crop&w=1600&q=80') center/cover;
+}
+footer{padding:30px 15px;text-align:center;background:#061b17;font-size:12px;letter-spacing:2px;line-height:2}
+.creator{color:#e9cc83;font-size:12px;margin-top:10px}
+button{
+  border:1px solid #e9cc83;color:#e9cc83;background:#103b30;
+  padding:12px 20px;border-radius:30px;cursor:pointer;
+  font-family:inherit;margin:8px;
+}
+button:hover{background:#e9cc83;color:#092c23}
+a{color:#e9cc83;text-decoration:none}
+</style>
+</head>
+
+<body>
+
+<canvas id="stars"></canvas>
+
+<section class="hero">
+  <div class="arabic">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+  <p class="subheading">TOGETHER WITH OUR FAMILIES</p>
+  <h1 class="script">Ubaidulla Qadri</h1>
+  <h2 class="gold">&</h2>
+  <h1 class="script">Nargis</h1>
+  <p>With the blessings of Almighty Allah, we joyfully invite you to celebrate our wedding ceremonies.</p>
+  <div class="date gold">DECEMBER 2026</div>
+  <a href="#invitation"><button>View Invitation ↓</button></a>
+</section>
+
+<section class="invitation" id="invitation">
+  <div class="heading">A Joyful Invitation</div>
+  <div class="subheading">A NEW BEGINNING</div>
+  <div class="content">
+    <p>In the name of Allah, the Most Gracious, the Most Merciful.</p>
+    <p>With immense happiness and gratitude to Almighty Allah, we invite you to join us as we celebrate the beautiful beginning of a new journey.</p>
+    <br>
+    <h2 class="script gold" style="font-size:38px">Abdulla Waheed Ahmed</h2>
+    <p class="subheading">REQUESTS YOUR KIND PRESENCE</p>
+  </div>
+</section>
+
+<section class="events" id="events">
+  <div class="heading">Wedding Celebrations</div>
+  <p class="subheading">FOUR BEAUTIFUL OCCASIONS</p>
+
+  <div class="event-grid">
+
+    <div class="event">
+      <h3>Haldi</h3>
+      <div class="event-date gold">05 December 2026</div>
+      <p>Saturday</p>
+      <p>3:00 PM onwards</p>
+      <p>At Home</p>
+      <p>Nowrozabad, Madhya Pradesh</p>
+    </div>
+
+    <div class="event">
+      <h3>Milad</h3>
+      <div class="event-date gold">06 December 2026</div>
+      <p>Sunday</p>
+      <p>After Namaze Isha</p>
+      <p>At Home</p>
+      <p>Nowrozabad, Madhya Pradesh</p>
+    </div>
+
+    <div class="event">
+      <h3>Nikah</h3>
+      <div class="event-date gold">07 December 2026</div>
+      <p>Monday</p>
+      <p>After Namaze Isha</p>
+      <p>Samudayik Bhavan, Chota Bazar</p>
+      <p>Chirimiri, Chhattisgarh</p>
+    </div>
+
+    <div class="event">
+      <h3>Walima</h3>
+      <div class="event-date gold">09 December 2026</div>
+      <p>Wednesday</p>
+      <p>7:00 PM, after Maghrib</p>
+      <p>Eidgah Ke Samne</p>
+      <p>Nowrozabad, Madhya Pradesh</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="family">
+  <div class="heading">With Best Compliments</div>
+  <div class="family-grid">
+    <div class="family-card">Noorulla</div>
+    <div class="family-card">Naseemuddin</div>
+    <div class="family-card">Ahsan Ahmed</div>
+    <div class="family-card">Ahmed Mirja</div>
+    <div class="family-card">Naushad Ahmed</div>
+    <div class="family-card">Siddiqui Family</div>
+  </div>
+  <p class="gold">Family, Relatives & Friends</p>
+</section>
+
+<section class="countdown">
+  <div class="heading">Countdown to Nikah</div>
+  <p class="subheading">07 DECEMBER 2026</p>
+  <div class="timer">
+    <div class="time-box"><strong id="days">00</strong><span>DAYS</span></div>
+    <div class="time-box"><strong id="hours">00</strong><span>HOURS</span></div>
+    <div class="time-box"><strong id="minutes">00</strong><span>MINUTES</span></div>
+    <div class="time-box"><strong id="seconds">00</strong><span>SECONDS</span></div>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="heading">We Await Your Presence</div>
+  <p class="content">Your presence and blessings will make our celebration even more special. May Allah bless this new journey with happiness, love and barakah.</p>
+  <br>
+  <h2 class="script gold" style="font-size:40px">Ubaidulla Qadri & Family</h2>
+  <br>
+  <button onclick="shareInvitation()">Share Invitation on WhatsApp</button>
+</section>
+
+<footer>
+  MADE WITH LOVE · UBAIDULLA QADRI & NARGIS · 2026
+  <div class="creator">Created by Mohi Uddin & Alim Uddin</div>
+</footer>
+
+<script>
+// Golden animated stars
+const canvas=document.getElementById("stars");
+const ctx=canvas.getContext("2d");
+let stars=[];
+
+function resizeCanvas(){
+  canvas.width=window.innerWidth;
+  canvas.height=window.innerHeight;
+  stars=Array.from({length:90},()=>({
+    x:Math.random()*canvas.width,
+    y:Math.random()*canvas.height,
+    size:Math.random()*1.8+0.4,
+    alpha:Math.random(),
+    speed:Math.random()*0.012+0.003
+  }));
+}
+
+function drawStars(){
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  stars.forEach(s=>{
+    s.alpha+=s.speed;
+    if(s.alpha>1||s.alpha<0)s.speed*=-1;
+    ctx.beginPath();
+    ctx.arc(s.x,s.y,s.size,0,Math.PI*2);
+    ctx.fillStyle=`rgba(255,220,140,${Math.max(0,s.alpha)})`;
+    ctx.fill();
+  });
+  requestAnimationFrame(drawStars);
+}
+
+window.addEventListener("resize",resizeCanvas);
+resizeCanvas();
+drawStars();
+
+// Countdown to Nikah
+function updateCountdown(){
+  const target=new Date("2026-12-07T20:00:00+05:30").getTime();
+  const now=Date.now();
+  let distance=target-now;
+
+  if(distance<0)distance=0;
+
+  document.getElementById("days").textContent=Math.floor(distance/(1000*60*60*24));
+  document.getElementById("hours").textContent=Math.floor(distance/(1000*60*60)%24);
+  document.getElementById("minutes").textContent=Math.floor(distance/(1000*60)%60);
+  document.getElementById("seconds").textContent=Math.floor(distance/1000%60);
+}
+
+updateCountdown();
+setInterval(updateCountdown,1000);
+
+// WhatsApp sharing
+function shareInvitation(){
+  const message=
+`بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+
+Ubaidulla Qadri & Nargis
+
+With the blessings of Almighty Allah, we joyfully invite you to celebrate our wedding ceremonies.
+
+HALDI
+05 December 2026 | Saturday
+3:00 PM onwards
+At Home, Nowrozabad, Madhya Pradesh
+
+MILAD
+06 December 2026 | Sunday
+After Namaze Isha
+At Home, Nowrozabad, Madhya Pradesh
+
+NIKAH
+07 December 2026 | Monday
+After Namaze Isha
+Samudayik Bhavan, Chota Bazar
+Chirimiri, Chhattisgarh
+
+WALIMA
+09 December 2026 | Wednesday
+7:00 PM, after Maghrib
+Eidgah Ke Samne
+Nowrozabad, Madhya Pradesh
+
+Your presence and blessings are requested.
+
+Ubaidulla Qadri & Family`;
+
+  window.open(
+    "https://wa.me/?text="+encodeURIComponent(message),
+    "_blank"
+  );
+}
+</script>
+
+</body>
+</html>
